@@ -23,7 +23,7 @@ import Data.Text (Text)
 -- names do not include the starting @&@ and the ending @;@.
 htmlEntityMap :: HashMap Text Text
 htmlEntityMap =
-  -- NOTE This is a generated code, DO NOT edit. To regenerate, please see:
+  -- NOTE This is generated code, DO NOT edit. To regenerate, please see:
   --
   -- https://github.com/mrkkrp/html-entity-map-gen.
   fromList
