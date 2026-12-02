@@ -1,9 +1,10 @@
 module Main (main) where
 
 import Criterion.Main
-import Data.HTML.Entities
 import Data.HashMap.Strict qualified as M
 import Data.Text qualified as T
+
+import Data.HTML.Entities
 
 -- | I used this to decide whether using @unordered-containers@ makes sense
 -- or @containers@ will do.
