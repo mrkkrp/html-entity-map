@@ -33,17 +33,17 @@ flag dev
   default: False
   manual: True
 
-library
-  exposed-modules: Data.HTML.Entities
+common shared
   default-language: GHC2021
   build-depends:
     base >=4.15 && <5,
     text >=0.2 && <2.2,
     unordered-containers >=0.2.5 && <0.3,
 
+  ghc-options: -Wall
+
   if flag(dev)
     ghc-options:
-      -Wall
       -Werror
       -Wredundant-constraints
       -Wpartial-fields
@@ -51,32 +51,17 @@ library
       -haddock
       -Winvalid-haddock
   else
-    ghc-options:
-      -O2
-      -Wall
+    ghc-options: -O2
+
+library
+  import: shared
+  exposed-modules: Data.HTML.Entities
 
 benchmark bench
+  import: shared
   type: exitcode-stdio-1.0
   main-is: Main.hs
   hs-source-dirs: bench
-  default-language: GHC2021
   build-depends:
-    base >=4.15 && <5,
     criterion >=0.6.2.1 && <1.7,
     html-entity-map,
-    text >=0.2 && <2.2,
-    unordered-containers >=0.2.5 && <0.3,
-
-  if flag(dev)
-    ghc-options:
-      -Wall
-      -Werror
-      -Wredundant-constraints
-      -Wpartial-fields
-      -Wunused-packages
-      -haddock
-      -Winvalid-haddock
-  else
-    ghc-options:
-      -O2
-      -Wall
