@@ -1,10 +1,9 @@
 # HTML entity map
 
-[![License BSD3](https://img.shields.io/badge/license-BSD3-brightgreen.svg)](http://opensource.org/licenses/BSD-3-Clause)
+[![License BSD3](https://img.shields.io/badge/license-BSD3-brightgreen.svg)](https://opensource.org/licenses/BSD-3-Clause)
 [![Hackage](https://img.shields.io/hackage/v/html-entity-map.svg?style=flat)](https://hackage.haskell.org/package/html-entity-map)
-[![Stackage Nightly](http://stackage.org/package/html-entity-map/badge/nightly)](http://stackage.org/nightly/package/html-entity-map)
-[![Stackage LTS](http://stackage.org/package/html-entity-map/badge/lts)](http://stackage.org/lts/package/html-entity-map)
-[![CI](https://github.com/mrkkrp/html-entity-map/actions/workflows/ci.yaml/badge.svg)](https://github.com/mrkkrp/html-entity-map/actions/workflows/ci.yaml)
+[![Stackage Nightly](https://www.stackage.org/package/html-entity-map/badge/nightly)](https://www.stackage.org/nightly/package/html-entity-map)
+[![Stackage LTS](https://www.stackage.org/package/html-entity-map/badge/lts)](https://www.stackage.org/lts/package/html-entity-map)
 
 The library contains a pre-generated map from HTML5 entity names to the
 corresponding Unicode `Text`.
